@@ -1,143 +1,189 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "songs": [
     {
       "id": "DECO-0001",
       "title": "相愛性理論",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0002",
       "title": "ハルイチ。",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0003",
       "title": "愛+K=aKi",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0004",
       "title": "心壊サミット",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0005",
       "title": "愛言葉",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0006",
       "title": "恋様シート",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0007",
       "title": "僕みたいな君、君みたいな僕。",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0008",
       "title": "キミ以上、ボク未満。",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0009",
       "title": "好きよ好きよも好きのうち",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0010",
       "title": "罪と罰",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0011",
       "title": "\"bye-bye\" by my 愛",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0012",
       "title": "愛 think so,",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0013",
       "title": "二息歩行",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0014",
       "title": "一人ぼっちで二人きり",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0015",
       "title": "ショコラビーツ",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0016",
       "title": "トリノアイウタ",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0017",
       "title": "飴模様",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0018",
       "title": "むかしむかしのきょうのぼく",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0019",
       "title": "ゆめゆめ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0020",
       "title": "愛迷エレジー",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0021",
       "title": "モザイクロール",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0022",
       "title": "弱虫モンブラン",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0023",
       "title": "ペダルハート",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0024",
@@ -145,211 +191,281 @@
       "aliases": [
         "愛言葉II"
       ],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0025",
       "title": "ストリーミングハート",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0026",
       "title": "おじゃま虫",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0027",
       "title": "毒占欲",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0028",
       "title": "Lonely Shit",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0029",
       "title": "Starlight Girl",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0030",
       "title": "たんこぶベイベ",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0031",
       "title": "大掃除",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0032",
       "title": "音偽バナシ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0033",
       "title": "アンチビート",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0034",
       "title": "妄想税",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0035",
       "title": "an",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0036",
       "title": "8月31日",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0037",
       "title": "ゴーストルール",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0038",
       "title": "リバーシブル・キャンペーン",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0039",
       "title": "LOVE DOLL",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0040",
       "title": "散散駄目調子",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0041",
       "title": "妄想感傷代償連盟",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0042",
       "title": "いいや",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0043",
       "title": "正義のタレット",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0044",
       "title": "ライアーダンス",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0045",
       "title": "Find The Light",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0046",
       "title": "生心病",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0047",
       "title": "針鼠",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0048",
       "title": "Sprite Girl",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0049",
       "title": "at",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0050",
       "title": "アンドロイドガール",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0051",
       "title": "スクランブル交際",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0052",
       "title": "モスキート",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0053",
       "title": "乙女解剖",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0054",
       "title": "人質交換",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0055",
       "title": "シンセカイ案内所",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0056",
       "title": "サイコグラム",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0057",
       "title": "夜行性ハイズ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0058",
       "title": "ヒバナ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0059",
@@ -357,121 +473,161 @@
       "aliases": [
         "愛言葉III"
       ],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0060",
       "title": "ネオネオン",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0061",
       "title": "アンデッドアリス",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0062",
       "title": "フェイクアクター",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0063",
       "title": "勘違い性反希望症",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0064",
       "title": "君が嫌いだ",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0065",
       "title": "依存香炉",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0066",
       "title": "秘宴",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0067",
       "title": "なになに",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0068",
       "title": "ネガティブ進化論",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0069",
       "title": "ポジティブ・パレード",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0070",
       "title": "ヴァンパイア",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0071",
       "title": "アニマル",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0072",
       "title": "状態異常彼女",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0073",
       "title": "U",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0074",
       "title": "シンデレラ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0075",
       "title": "ケサランパサラン",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0076",
       "title": "ギフト",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0077",
       "title": "パラサイト",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0078",
       "title": "ジレンマ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0079",
@@ -479,115 +635,153 @@
       "aliases": [
         "おじゃま虫II"
       ],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0080",
       "title": "ルーキー",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0081",
       "title": "ハオ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0082",
       "title": "友達バリア",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0083",
       "title": "あいたい星人",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0084",
       "title": "サッドガール・セックス",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0085",
       "title": "モニタリング",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0086",
       "title": "本命",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0087",
       "title": "ネバーランド",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0088",
       "title": "キスミーザウルス",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0089",
       "title": "キメラ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0090",
       "title": "サラマンダー",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0091",
       "title": "毒林檎",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0092",
       "title": "ボルテッカー",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0093",
       "title": "ラビットホール",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0094",
       "title": "ゾンビ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0095",
       "title": "宇宙散歩",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0096",
       "title": "マネキン",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0097",
       "title": "ブループラネット",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0098",
@@ -595,25 +789,33 @@
       "aliases": [
         "愛言葉IV"
       ],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0099",
       "title": "テレパシ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "S",
+      "weight": 15
     },
     {
       "id": "DECO-0100",
       "title": "チェリーポップ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0101",
       "title": "マシュマロ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0102",
@@ -621,43 +823,57 @@
       "aliases": [
         "愛言葉V"
       ],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0103",
       "title": "ラブパラ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0104",
       "title": "ダミーロマンス",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0105",
       "title": "レインボーダー",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0106",
       "title": "砂時計",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0107",
       "title": "恋距離遠愛",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0108",
       "title": "三つ葉のクローバー",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0109",
@@ -665,241 +881,321 @@
       "aliases": [
         "No You,No Me"
       ],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0110",
       "title": "ダミーダミー",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0111",
       "title": "ラヴゲイザー",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0112",
       "title": "僕の名前は",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0113",
       "title": "ハートアラモード",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0114",
       "title": "Rooter's Song",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0115",
       "title": "チャンバラジョニー",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0116",
       "title": "初嵐",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0117",
       "title": "カイコ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0118",
       "title": "リズム",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0119",
       "title": "Journey",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0120",
       "title": "ハローセカイ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0121",
       "title": "デビルじゃないもん",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "A",
+      "weight": 5
     },
     {
       "id": "DECO-0122",
       "title": "ジェスチャ",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0123",
       "title": "洗脳",
       "aliases": [],
-      "random": true
+      "random": true,
+      "rank": "B",
+      "weight": 1
     },
     {
       "id": "DECO-0124",
       "title": "オートスコピー",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0125",
       "title": "隠恋慕",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0126",
       "title": "帰想本能",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0127",
       "title": "リノリウム",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0128",
       "title": "SToRY",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0129",
       "title": "FUN!!",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0130",
       "title": "ファイアダンス",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0131",
       "title": "スマイル*シンフォニー",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0132",
       "title": "そこに在る、光。",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0133",
       "title": "ing",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0134",
       "title": "ん←ゅちぷか",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0135",
       "title": "くるくるおにく♪",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0136",
       "title": "6ui",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0137",
       "title": "過去世",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0138",
       "title": "今日生まれる君 明日生まれる僕",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0139",
       "title": "未来世",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0140",
       "title": "Re:[repaint]",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0141",
       "title": "なんでしょ？",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0142",
       "title": "5/29 -キミノオト-",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0143",
       "title": "5/29 -ボクノオト-",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0144",
       "title": "Lovrel",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0145",
       "title": "誰だって「誰だっけ」",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0146",
       "title": "Lovrell",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0147",
       "title": "ANIMALIA",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0149",
       "title": "needLe",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0151",
@@ -907,19 +1203,25 @@
       "aliases": [
         "アンダーカバー"
       ],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0152",
       "title": "Reunion",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     },
     {
       "id": "DECO-0153",
       "title": "Rebirth",
       "aliases": [],
-      "random": false
+      "random": false,
+      "rank": null,
+      "weight": 0
     }
   ]
 }
